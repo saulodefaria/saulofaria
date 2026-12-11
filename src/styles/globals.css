@@ -1,5 +1,42 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "dmSans";
+  src: url("/fonts/dm-sans-variable.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "archivoBlack";
+  src: url("/fonts/archivo-black.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+/* Match the local Arial fallback to each web font while it loads. */
+@font-face {
+  font-family: "dmSans Fallback";
+  src: local("Arial");
+  ascent-override: 94.36%;
+  descent-override: 29.49%;
+  line-gap-override: 0%;
+  size-adjust: 105.13%;
+}
+
+@font-face {
+  font-family: "archivoBlack Fallback";
+  src: local("Arial");
+  ascent-override: 70.47%;
+  descent-override: 16.86%;
+  line-gap-override: 0%;
+  size-adjust: 124.59%;
+}
+
+:root {
+  --font-dm-sans: "dmSans", "dmSans Fallback";
+  --font-archivo-black: "archivoBlack", "archivoBlack Fallback";
+}
+
 @theme inline {
   --color-paper: #f8f4ed;
   --color-paper-light: #fdfaf4;

@@ -1,12 +1,10 @@
 # dependencies
 /node_modules
 
-# Next.js build output
-/.next
-/out
-
-# previous local build output
+# Astro build output and Wrangler state
+/.astro
 /dist
+/.wrangler
 
 # local environment files
 .env*
@@ -17,7 +15,6 @@
 
 # TypeScript
 *.tsbuildinfo
-next-env.d.ts
 
 # system files
 .DS_Store

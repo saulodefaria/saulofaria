@@ -1,0 +1,23 @@
+---
+import { Image } from "astro:assets";
+
+interface Props {
+  src: ImageMetadata;
+  alt: string;
+  sizes: string;
+}
+
+const { src, alt, sizes } = Astro.props;
+---
+
+<Image
+  class="absolute inset-0 h-full w-full text-transparent object-contain object-center transition-transform duration-500 ease-out motion-safe:group-hover:-translate-y-1 motion-safe:group-hover:scale-[1.025] motion-safe:group-focus-visible:-translate-y-1 motion-safe:group-focus-visible:scale-[1.025]"
+  src={src}
+  alt={alt}
+  sizes={sizes}
+  widths={[256, 384, 640, 750, 828, 1080, 1200, src.width]}
+  format="webp"
+  quality={75}
+  loading="lazy"
+  decoding="async"
+/>

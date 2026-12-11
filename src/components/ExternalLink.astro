@@ -1,0 +1,17 @@
+---
+import Icon from "./Icon.astro";
+
+interface Props {
+  href: string;
+  class?: string;
+}
+
+const projectLinkClass =
+  "inline-flex items-center gap-2 border-b border-current pb-1 text-[.73rem] font-[820] uppercase tracking-[.07em] transition-colors hover:text-red focus-visible:text-red [&_svg]:size-3.75";
+const { class: className = projectLinkClass, href } = Astro.props;
+---
+
+<a class={className} href={href} target="_blank" rel="noreferrer">
+  <slot />
+  <Icon name="ArrowUpRight" />
+</a>

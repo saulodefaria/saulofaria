@@ -1,0 +1,38 @@
+---
+import "../styles/globals.css";
+
+const socialTitle = "Saulo Faria — Engineer & Product Builder";
+const socialDescription = "Engineering experience, product thinking, and the perspective of a former founder.";
+const socialImage = new URL("/opengraph-image.png", Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f4ed" />
+    <title>Saulo Faria — Senior Software Engineer &amp; Product Builder</title>
+    <meta name="description" content="Saulo Faria is a senior software engineer, product builder, and former founder who builds reliable systems and useful products." />
+    <meta property="og:title" content={socialTitle} />
+    <meta property="og:description" content={socialDescription} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={Astro.site?.href} />
+    <meta property="og:image" content={socialImage.href} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1730" />
+    <meta property="og:image:height" content="909" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={socialTitle} />
+    <meta name="twitter:description" content={socialDescription} />
+    <meta name="twitter:image" content={socialImage.href} />
+    <meta name="twitter:image:type" content="image/png" />
+    <meta name="twitter:image:width" content="1730" />
+    <meta name="twitter:image:height" content="909" />
+    <link rel="icon" type="image/png" href="/icon.png" sizes="512x512" />
+    <link rel="preload" href="/fonts/dm-sans-variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin />
+    <slot name="head" />
+  </head>
+  <body><slot /></body>
+</html>
