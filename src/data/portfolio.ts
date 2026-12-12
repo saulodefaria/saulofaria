@@ -57,7 +57,7 @@ export const moreProjects = [
       "A browser game controlled by hand movements through the webcam. I built it as an experiment in computer vision, interaction design, and fast feedback.",
     proof: "Next.js · TypeScript · Hand tracking",
     image: ballCatcher,
-    imageAlt: "Ball Catcher game interface with falling balls and a camera-based hand controller",
+    imageAlt: "Ball Catcher pixel-art title screen with difficulty options and a Start Game button",
     liveUrl: "https://catch.saulofaria.com",
     repoUrl: "https://github.com/saulodefaria/ball-catcher-next",
   },
